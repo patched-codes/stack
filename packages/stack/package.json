@@ -72,7 +72,7 @@
     "@types/react-avatar-editor": "^13.0.3",
     "autoprefixer": "^10.4.17",
     "chokidar-cli": "^3.0.0",
-    "esbuild": "^0.20.2",
+    "esbuild": "^0.28.1",
     "next": "^14.1.0",
     "postcss": "^8.4.38",
     "postcss-nested": "^6.0.1",
