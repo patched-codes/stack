@@ -41,7 +41,7 @@
     "lucide-react": "^0.378.0",
     "next": "^14.1",
     "next-themes": "^0.2.1",
-    "nodemailer": "^6.9.10",
+    "nodemailer": "^9.0.1",
     "openid-client": "^5.6.4",
     "posthog-js": "^1.149.1",
     "react": "^18.2",
